@@ -2,7 +2,11 @@
 
 **곽성재** · 여명거리 Applied AI Engineer
 
-2023년에는 메신저를 따라 만들었고, 지금은 오픈소스 메신저 [oort](https://github.com/yeomyeonggeori/oort)를 만듭니다.<br>
-[창업지원도움e](https://www.k-startup.ai), [oh-my-design](https://oh-my-design.kr), [auto-hwp](https://autohwp.com)를 만들었고, 패스트캠퍼스에 [Claude Design 강의](https://fastcampus.co.kr/biz_online_claudedesign)를 열었습니다.
+2023년에는 메신저를 따라 만들었고, 지금은 오픈소스 메신저 [oort](https://github.com/yeomyeonggeori/oort)를 만듭니다.
+
+- [oh-my-design](https://oh-my-design.kr) · 디자인 시스템을 에이전트에 전달하는 CLI <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/kwakseongjae/oh-my-design?style=flat-square&label=%E2%98%85&labelColor=21262d&color=21262d"><img src="https://img.shields.io/github/stars/kwakseongjae/oh-my-design?style=flat-square&label=%E2%98%85&labelColor=eff2f5&color=eff2f5" alt="스타 수" align="top"></picture>
+- [auto-hwp](https://autohwp.com) · HWP와 HWPX를 열고 고치는 엔진과 SDK <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/kwakseongjae/auto-hwp?style=flat-square&label=%E2%98%85&labelColor=21262d&color=21262d"><img src="https://img.shields.io/github/stars/kwakseongjae/auto-hwp?style=flat-square&label=%E2%98%85&labelColor=eff2f5&color=eff2f5" alt="스타 수" align="top"></picture>
+- [창업지원도움e](https://www.k-startup.ai) · AI로 사업계획서 초안을 쓰는 서비스
+- [패스트캠퍼스 강의](https://fastcampus.co.kr/biz_online_claudedesign) · Claude Design으로 하는 디자인 자동화
 
 [kosine.xyz](https://kosine.xyz) · [Blog](https://blog.kosine.xyz) · [Threads](https://www.threads.com/@daon_k) · [LinkedIn](https://www.linkedin.com/in/kwakseongjae/) · [Mail](mailto:gkffhdnls13@gmail.com)
